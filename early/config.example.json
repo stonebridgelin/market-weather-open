@@ -1,0 +1,22 @@
+{
+  "EARLY_WEB_ENABLED": false,
+  "EARLY_MODE": "shadow",
+  "NOTIFY_ENABLED": false,
+  "OPS_ALERT_ENABLED": true,
+  "SHADOW_LOG_ENABLED": true,
+  "TREND_DISPLAY_ENABLED": false,
+  "_TREND_DISPLAY_ENABLED_note": "网站 R 显示开关在 web_local.json 的 trend_display_enabled，此处保留为 false 不承担网站开关作用",
+  "ntfy_url": "https://ntfy.sh",
+  "ntfy_allowed_hosts": [
+    "ntfy.sh"
+  ],
+  "ntfy_topic_file": "/srv/mw/config/ntfy_topic",
+  "site_url": "<网站地址>",
+  "lock_file": "/srv/lock/run.lock",
+  "shadow_dir": "/srv/app/market_weather/data/shadow",
+  "project_b0_inputs": {
+    "display_backtest_path": "/srv/app/market_weather/data/forward/wprime/display_backtest.json",
+    "display_rebase_path": "/srv/app/market_weather/data/forward/wprime/display_rebase.json",
+    "display_published_path": "/srv/mw/web-repo/data/wprime_display.json"
+  }
+}

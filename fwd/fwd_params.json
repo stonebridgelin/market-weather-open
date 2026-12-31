@@ -1,0 +1,75 @@
+{
+ "schema": "rfwd-params-1",
+ "design": "R-fwd v5",
+ "design_file": "docs/design/R-fwd_设计_v5.md",
+ "design_sha256": "d063ec1e0be629888a2d1a53be73c55793e36b903eb3b4796c4fe5bb18aa118f",
+ "rwarn_design_sha256": "6b05e15e6c8c6cc272dee142424a4a4507b783baa0f2c71afd63fbf8be16ab0d",
+ "engine_file": "research/rwarn/formal/engine.py",
+ "engine_sha256": "3fae3e7d8fbbf5fb315f36c1541d116fa537f4d268392133025f94897e47e55e",
+ "rwarn_params_sha256": "993d075f454f195fb8c98f20ab3dd1be8dbb5dec13305eda28c92e3622e6aa7f",
+ "rwarn_run_file": "research/rwarn/formal/run.py",
+ "rwarn_run_sha256": "6ee9ee41a37a6898dd423e887a64672ab3a8a320f6f2cd600f4527d2d61f9618",
+ "tz": "America/New_York",
+ "start_time": "18:05:00",
+ "input_cutoff": "18:30:00",
+ "mr_computed_cutoff": "18:00:00",
+ "attest_deadline": "19:00:00",
+ "fetch_retry_seconds": 60,
+ "max_clock_skew_seconds": 120,
+ "monotonic_allowed": ["GetTickCount64()", "clock_gettime(CLOCK_BOOTTIME)"],
+ "seed_end": "2026-09-25",
+ "splice_month": "2026-09",
+ "warmup_start": "1997-01-02",
+ "record_days": 504,
+ "maturity_days": 60,
+ "ops_report_day": 252,
+ "result_price_extra_days": 5,
+ "evaluation_deadline_days": 20,
+ "sources": {
+  "spx": {"kind": "yahoo_chart", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=3mo&interval=1d", "expected_lag": 0, "symbol": "^GSPC"},
+  "vix": {"kind": "yahoo_chart", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?range=3mo&interval=1d", "expected_lag": 0, "symbol": "^VIX"},
+  "oas": {"kind": "fred_csv", "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2", "expected_lag": 1}
+ },
+ "tsa": [
+  {"name": "globalsign", "url": "http://timestamp.globalsign.com/tsa/r6advanced1", "policy_accuracy_seconds": null, "policy_source": null},
+  {"name": "sslcom", "url": "http://ts.ssl.com", "policy_accuracy_seconds": null, "policy_source": null}
+ ],
+ "tsa_timeout_seconds": 30,
+ "tsa_attempts": 3,
+ "trust_roots_sha256": {"globalsign": ["2cabeafe37d06ca22aba7391c0033d25982952c453647349763a3ab5ad6ccf69"], "sslcom": ["85666a562ee0be5ce925c1d8890a6f76a87ec16d4d7d5f29ea7419cf20123b69"]},
+ "chain_genesis": "6920512cb009eba48077783ccf6b049f445ee0419a770b8b5c0f759eb0badaae",
+ "T0": "2026-11-02",
+ "mr": {
+  "file": "data/external/market_risk_v2_0_AB_forward.csv",
+  "protocol": "market-risk 2026-10-26 确认：每个变体一行（先 A 后 B）；computed_at 为 UTC；row_hash = SHA-256(prev_hash + '|' + 前 9 列原文逗号连接)；见 fwd/mr.py 与 README_接口 第 2 节",
+  "warmup_from": "2026-09-28",
+  "invalid_rule": "all_valid != 1 按缺失",
+  "meta_required_sha256": {
+   "forward_track.py": "a900a97668e3f6e451db02615d5fb10429c04ce69249491f1e23be99f7b7de7a",
+   "registered_v20.py": "77f1e9616eb9ab6f23487fda2b4be215ba00c2ab4b6c6051f87427a98c63ff59",
+   "registered_v20_validation.py": "dc5540eb385e13c64734f509d84ac05b52329aee05ed07c6fe6cfbffa19ed453",
+   "channels.py": "6115909a6ff9d89250861eef409dca2b1b39b474752927db3a90d3dde5542991",
+   "inputs.py": "e08bf0363869dd86aca5014905248e0e70feb28814634dfa8dc8bad37aa12341",
+   "state_machine.py": "15d94bb202004c9942f942d6be5da640e78a8281f2a549cbe5a648532979f2bd",
+   "convergence.py": "d37447e0ed36c9dd4f85eef5b391271b8b6dfa61de98323910c38ba3e2c506ea",
+   "data_v20.py": "d7fb49ef8d21c49a81b058c4bf16ed13dafdb17b0a5fc43ca3dcc03dbc7be227",
+   "snapshot.py": "a3d658334949c881c9522e8b9938f8b739983990ee26f856fb2637a4df6c8857"
+  }
+ },
+ "site_repo": {
+  "url": "https://github.com/stonebridgelin/market-weather-site",
+  "branch": "main",
+  "start_commit": "807bfcb51920e302d93ebc683fbf7bc2b69b85b0",
+  "attest_dir": "attest"
+ },
+ "sm": {
+  "SM1": {"days": 10},
+  "SM2": {"days": 5, "vix_window": 252, "oas_lookback": 20},
+  "SM3": {"days": 3, "mult": 1.02},
+  "SM4": {"days": 5, "n_available_min": 4, "n_good_min": 4, "sma": 50, "vix_window": 252, "oas_lookback": 20, "rv_short": 20, "rv_long": 252},
+  "flicker_len": 10,
+  "post_window": 60
+ },
+ "k8_edges": [15, 20, 25, 30],
+ "medium": {"label_drop": 0.05, "ep_on": 0.05, "ep_off": 0.025, "big": 0.10}
+}

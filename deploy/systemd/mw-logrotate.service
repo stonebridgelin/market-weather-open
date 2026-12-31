@@ -1,0 +1,10 @@
+[Unit]
+OnFailure=mw-alert@%n.service
+Description=market_weather 日志轮转
+After=local-fs.target
+
+[Service]
+Type=oneshot
+User=root
+Group=root
+ExecStart=/usr/local/sbin/mw-rotate-logs

@@ -1,0 +1,21 @@
+// T04 附注 D R1 修补：非法行结构的共用定义（测试用，合成夹具）
+export const BAD_ROWS = {
+  'null 行': (f) => { f.units.SPY = [null] },
+  '数组行': (f) => { f.units.SPY[0] = ['2026-08-01', 1, 0] },
+  '缺键': (f) => { delete f.units.SPY[3].temp },
+  '多键': (f) => { f.units.SPY[3].vol20_fc = 0.1 },
+  'temp 字符串': (f) => { f.units.SPY[3].temp = '1' },
+  'temp 小数': (f) => { f.units.SPY[3].temp = 1.5 },
+  'temp 越界': (f) => { f.units.SPY[3].temp = 5 },
+  'temp 布尔': (f) => { f.units.SPY[3].temp = true },
+  'close 字符串': (f) => { f.units.SPY[3].close = '100' },
+  'close 为 0': (f) => { f.units.SPY[3].close = 0 },
+  'close 为 NaN': (f) => { f.units.SPY[3].close = NaN },
+  '日期非法': (f) => { f.units.SPY[3].date = '2026-02-30' },
+  '日期数字': (f) => { f.units.SPY[3].date = 20260801 },
+  '日期乱序': (f) => { f.units.SPY.reverse() },
+  '日期晚于 as_of': (f) => { f.units.SPY[59].date = '2026-09-30' },
+  '超过 60 行': (f) => { f.units.SPY.unshift({ date: '2026-07-01', close: 1, temp: 0 }) },
+  'units 为数组': (f) => { f.units = [] },
+  'as_of 非法': (f) => { f.as_of = '2026-9-29' },
+}

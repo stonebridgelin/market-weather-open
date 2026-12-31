@@ -1,0 +1,8 @@
+{
+  "seq": 1,
+  "forward_start": "2026-11-25",
+  "display_rebase_sha256": "ba5e274c42a94f8813894a5a789b9c673cf64669b97f09600f05f908ab69baef",
+  "registration_sha256": "6cd0cb2220831b19de69e2ad41d1048c5357b53310470e915fb498857bc0f5a6",
+  "verify_output_sha256": "e42fade2899c9f6a1986a6d579cb4895cafb45edb9de7129b9ac97044636bfc0",
+  "release_manifest_sha256": "057d241e74d68faf8471508aa794ad60e8acb455a6229c25168f0dec8983316c"
+}

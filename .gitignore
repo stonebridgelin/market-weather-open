@@ -1,0 +1,45 @@
+# secrets
+.env
+*.env
+# data lives outside the repo (see README)
+data/
+*.pkl
+*.parquet
+*.csv.gz
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+# os / ide
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+web_build/web_local.json
+web/node_modules/
+
+# R-semi 原始响应不入库（停顿点 1 决定）；哈希登记在 input_manifest.csv 与 data_check.md
+research/rsemi/raw/
+
+# 本地代理说明，不入库
+AGENTS.md
+
+# 硬门临时目录与临时证据（瘦身与清理卡 E.3，2026-12-02）：原始输出跑完即删或进 ~/projects/_archive/
+.worktrees/
+reviews/**/*tmp/
+reviews/**/basetemp/
+
+# M07 仓库瘦身补充（2026-12-14）
+.claude/
+.venv
+.pytest_cache/
+.uv-cache/
+.uv-cache-review/
+.tmp/
+web_build/web_local.json.gate_value
+
+# 待删文件暂存处（2026-12-30）
+_to_delete/

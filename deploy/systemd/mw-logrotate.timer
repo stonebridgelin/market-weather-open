@@ -1,0 +1,11 @@
+[Unit]
+Description=market_weather 每日美东 03:00 轮转日志
+
+[Timer]
+OnCalendar=*-*-* 03:00 America/New_York
+Persistent=false
+AccuracySec=1s
+Unit=mw-logrotate.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,2 @@
+# Linux 入口脚本按 LF 检出（bash 不接受 CRLF；迁移实现 1）。放在子目录内，不改根 .gitattributes。
+* text eol=lf

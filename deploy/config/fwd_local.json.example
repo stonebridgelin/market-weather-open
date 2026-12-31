@@ -1,0 +1,6 @@
+{
+ "site_dir": "/srv/mw/market-weather-site",
+ "mr_file": "/srv/mr/out/market_risk_v2_0_AB_forward.csv",
+ "mr_prices_file": "/srv/mr/out/prices_forward.csv",
+ "mr_tool_file": "/srv/mr/app/v20_forward/forward_track.py"
+}

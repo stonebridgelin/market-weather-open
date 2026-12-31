@@ -1,0 +1,2 @@
+# systemd 单元与服务器配置样板按 LF 检出（迁移实现 1）。放在子目录内，不改根 .gitattributes。
+* text eol=lf

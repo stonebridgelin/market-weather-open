@@ -1,0 +1,12 @@
+# market-risk v20_forward 计时器（迁移设计 v5 §5.1：美东工作日 17:30，Persistent=false，不补跑）。
+[Unit]
+Description=Timer for mr-v20-forward.service
+
+[Timer]
+OnCalendar=Mon..Fri 17:30 America/New_York
+Persistent=false
+AccuracySec=1s
+Unit=mr-v20-forward.service
+
+[Install]
+WantedBy=timers.target

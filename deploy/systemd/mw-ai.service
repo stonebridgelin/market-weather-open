@@ -1,0 +1,26 @@
+# market_weather mw-ai（任务卡 S19 第 2 节）。安装到 /etc/systemd/system/。不设定时器。
+[Unit]
+OnFailure=mw-alert@%n.service
+OnSuccess=mw-ai-web.service
+Description=market_weather AI daily analysis
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=mw
+Group=mw
+UMask=0027
+WorkingDirectory=/srv/app/market_weather
+Environment=TZ=Etc/GMT+7
+Environment=LC_ALL=C.UTF-8
+Environment=LANG=C.UTF-8
+Environment=PYTHONIOENCODING=utf-8
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/srv/app/market_weather/scripts/linux/run_ai.sh
+TimeoutStartSec=2h
+TimeoutStartFailureMode=kill
+FinalKillSignal=SIGKILL
+TimeoutStopSec=30s
+KillMode=control-group
+MemoryAccounting=yes

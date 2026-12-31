@@ -1,0 +1,45 @@
+# market_weather mw-early（方案 P1/P3 第 3.1 稿；任务卡 2026-12-12 第 2.1 稿）。安装到 /etc/systemd/system/。
+#
+# 主触发方式（需服务器核对 systemd 支持 OnSuccess= 且 mw-rec.service 未设 RemainAfterExit=）：
+#   在 /etc/systemd/system/mw-rec.service 的 [Unit] 段追加：
+#     OnSuccess=mw-early.service
+#   并执行 systemctl daemon-reload。
+#   （mw-rec 失败时不触发 mw-early，交 22:40 mw-web 兜底。）
+#
+# 备选触发方式（若服务器 systemd 不支持 OnSuccess=）：
+#   在 scripts/linux/run_rec.sh 末尾，将 `"$VENV_PY" -m fwd daily "$@"` 改为：
+#     rec_rc=0
+#     "$VENV_PY" -m fwd daily "$@" || rec_rc=$?
+#     if [ "$rec_rc" -eq 0 ]; then
+#         exec 9<&-
+#         early_rc=0
+#         "$VENV_PY" -X utf8 -m early.run --config /srv/mw/config/early_local.json || early_rc=$?
+#         echo "early.run exit $early_rc"
+#     fi
+#     exit "$rec_rc"
+#   （只有 fwd daily 退出码为 0 时才释放锁并调用 early.run；失败时直接返回 rec_rc，不调用 early.run。）
+[Unit]
+OnFailure=mw-alert@%n.service
+OnSuccess=mw-early-web.service
+Description=market_weather early W-prime/B0 calculation, shadow log, and ntfy notification
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=mw
+Group=mw
+UMask=0027
+WorkingDirectory=/srv/app/market_weather
+Environment=TZ=Etc/GMT+7
+Environment=LC_ALL=C.UTF-8
+Environment=LANG=C.UTF-8
+Environment=PYTHONIOENCODING=utf-8
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/srv/app/market_weather/.venv/bin/python -X utf8 -m early.run --config /srv/mw/config/early_local.json
+TimeoutStartSec=10m
+TimeoutStartFailureMode=kill
+FinalKillSignal=SIGKILL
+TimeoutStopSec=30s
+KillMode=control-group
+MemoryAccounting=yes

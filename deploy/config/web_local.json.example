@@ -1,0 +1,18 @@
+{
+ "data_dir": "/srv/mw/data/forward",
+ "params_file": "/srv/app/market_weather/fwd/fwd_params.json",
+ "repo_dir": "/srv/mw/market-weather-web",
+ "work_dir": "/srv/mw/web-work",
+ "repo_url": "https://github.com/stonebridgelin/market-weather-web",
+ "site_repo_url": "https://github.com/stonebridgelin/market-weather-site",
+ "recorder_root": "/srv/app/market_weather/fwd",
+ "recorder_site_dir": "/srv/mw/market-weather-site",
+ "frontend_dist": "/srv/app/market_weather/web/dist",
+ "wx_data_dir": "/srv/mw/data/wx_site/data",
+ "wx_registered_params_sha256": "",
+ "stocks_data_dir": "/srv/mw/data/stocks_site/data",
+ "ai_data_dir": "/srv/mw/ai_site",
+ "stocks_universe_dir": "/srv/app/market_weather/stocks",
+ "stocks_registered_universe_sha256": "",
+ "stocks_registered_corporate_actions_sha256": ""
+}

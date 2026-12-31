@@ -1,0 +1,14 @@
+{
+ "enabled": false,
+ "source_dir": "/srv/mw/market-weather-web",
+ "payload_file": "/srv/mw/market-weather-site/attest/rwarn_forward_payloads.jsonl",
+ "data_dir": "/srv/mw/ai_site",
+ "key_file": "/srv/mw/config/ai_api_key",
+ "model": "claude-sonnet-5-6",
+ "translate": {
+  "enabled": false,
+  "key_file": "/srv/mw/config/gemini_api_key",
+  "model": "gemini-3.5-flash-lite",
+  "fallback_model": "gemini-3.8-flash"
+ }
+}

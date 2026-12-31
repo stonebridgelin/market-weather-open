@@ -1,0 +1,25 @@
+# market_weather mw-web（迁移设计 v5 §5.1、§5.2、§6.2；迁移实现 1 卡第 1.4 项）。安装到 /etc/systemd/system/。
+[Unit]
+OnFailure=mw-alert@%n.service
+OnSuccess=mw-ai.service
+Description=market_weather website generator (wprime daily + web_build)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=mw
+Group=mw
+UMask=0027
+WorkingDirectory=/srv/app/market_weather
+ExecStart=/srv/app/market_weather/scripts/linux/run_web.sh
+# 执行时限（含等锁，从启动算起）。迁移审查 R1 B02：超时直接对整个 cgroup 发最终强杀（SIGKILL），
+# 不先发 SIGTERM、不等停止宽限期（需 systemd >= 246；服务器 systemd 255）。故 1 h 是硬上限。
+TimeoutStartSec=1h
+TimeoutStartFailureMode=kill
+FinalKillSignal=SIGKILL
+# 手工 systemctl stop（回退操作单第 1 步）：SIGTERM 发给 cgroup 内全部进程，30 秒内未退出再 SIGKILL。
+TimeoutStopSec=30s
+KillMode=control-group
+# 0E 偏离 2：保留内存记账；入口脚本在结束前把 memory.peak 写入日志
+MemoryAccounting=yes

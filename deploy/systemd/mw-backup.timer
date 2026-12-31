@@ -1,0 +1,12 @@
+# market_weather mw-backup（迁移设计 v5 §9；合并卡 §3.3：美东 23:50，夏令时由 systemd 按 America/New_York 处理）。
+[Unit]
+Description=Timer for mw-backup.service
+
+[Timer]
+OnCalendar=*-*-* 23:50 America/New_York
+Persistent=false
+AccuracySec=1s
+Unit=mw-backup.service
+
+[Install]
+WantedBy=timers.target

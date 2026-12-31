@@ -1,0 +1,10 @@
+ticker,date,action,param,source,note
+XLF,2016-09-19,spinoff_inkind,XLRE:0.139146,SEC filing (ChatGPT review),分拆 XLRE：取消 1.139146 拆股记录并删除同日 4.44356 现金分红记录，按 0.139146 股 XLRE 当日收盘计值
+WDC,2025-02-24,spinoff_inkind,SNDK:0.333333,公司公告（每 3 股 WDC 获 1 股 SNDK）,分拆 SNDK：原始价格当日 -28.6% 为分拆，不是行情
+ASML,2012-11-29,value_preserving,,公司公告（77:100 合股并返还资本）,合股与资本返还同时发生，缺少资本返还金额；当日按价值不变处理，不计当日收益
+COHR,2011-06-27,ignore_split,,价格核对,该拆股属于 II-VI（现 COHR），而 2022-09-08 前的 COHR 行情是旧 Coherent Inc.，价格未跳变
+COHR,2022-09-08,identity_start,,价格核对 + 公司事件,旧 Coherent Inc. 被 II-VI 收购，II-VI 改名 Coherent 沿用 COHR；此前行情属于另一家公司
+ARM,2023-09-14,identity_start,,价格核对,ARM 于 2023-09-14 上市；此前同代码行情属于其他证券
+SNDK,2025-02-24,identity_start,,价格核对,新 SanDisk 于 2025-02-24 从 WDC 分拆上市；此前同代码行情是 2016 年被收购的旧 SanDisk
+WOLF,2021-10-04,identity_start,,价格核对,Cree 于 2021-10-04 改名 Wolfspeed 并启用 WOLF；此前同代码行情属于其他证券（Cree 历史在 CREE 代码下，merged 中没有）
+WOLF,2025-09-29,identity_start,,价格核对 + 破产重组,破产重组后发行新股、旧股注销，当日 18 倍跳变不是行情

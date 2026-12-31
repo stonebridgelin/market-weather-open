@@ -1,0 +1,29 @@
+# 模板：market-risk 前瞻工具 v20_forward（迁移设计 v5 §3.2、§5.1；CLAUDE.md 第 10 条——入口 run_v20.sh 属 market-risk 侧，
+# 本项目不提供、不运行其代码，只约定：身份 mr、取同一把串行锁 /srv/lock/run.lock（等锁上限 5 分钟，flock -w 300）、
+# 执行时限：美东 17:30 启动，最迟 18:00 被终止——计时器 AccuracySec=1s 使启动不晚于 17:30:01，
+# TimeoutStartSec=29min50s ＋ TimeoutStartFailureMode=kill（超时直接对整个 cgroup 发 SIGKILL，不先 SIGTERM、不等停止宽限期，
+# 迁移审查 R1 B02；需 systemd >= 246），故最迟约 17:59:51 被强杀，留约 9 秒余量；KillMode=control-group、内存记账。
+# 服务器上已由 market-risk 侧部署的同名单元以其为准；本模板只用于核对上述约定。ExecStart 路径按 market-risk 侧实际填写。
+[Unit]
+Description=market-risk v20_forward (run_v20.sh, market-risk side)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=mr
+Group=mr
+UMask=0022
+Environment=TZ=Etc/GMT+7
+ExecStart=/srv/mr/app/bin/run_v20.sh
+TimeoutStartSec=29min50s
+TimeoutStartFailureMode=kill
+FinalKillSignal=SIGKILL
+TimeoutStopSec=30s
+KillMode=control-group
+MemoryAccounting=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+NoNewPrivileges=yes
+ReadWritePaths=/srv/mr /srv/_old/mr

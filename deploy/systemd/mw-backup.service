@@ -1,0 +1,21 @@
+# market_weather mw-backup（迁移设计 v5 §9；部署与切换合并卡 §3.3）。安装到 /etc/systemd/system/。
+[Unit]
+OnFailure=mw-alert@%n.service
+Description=market_weather daily backup
+After=local-fs.target
+
+[Service]
+Type=oneshot
+User=mw
+Group=mw
+# 备份含 W′ 盐等未公开材料：只有 mw 可读
+UMask=0077
+WorkingDirectory=/srv/app/market_weather
+ExecStart=/srv/app/market_weather/scripts/linux/backup.sh
+# 执行时限（含等锁 45 分钟）；超时直接对整个 cgroup 强杀，.partial 不会成为正式备份
+TimeoutStartSec=3h
+TimeoutStartFailureMode=kill
+FinalKillSignal=SIGKILL
+TimeoutStopSec=30s
+KillMode=control-group
+MemoryAccounting=yes

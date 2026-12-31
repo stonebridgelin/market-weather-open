@@ -1,0 +1,17 @@
+[Unit]
+Description=market_weather 任务失败告警 %i
+After=local-fs.target
+
+[Service]
+Type=oneshot
+User=mw
+Group=mw
+UMask=0027
+WorkingDirectory=/srv/app/market_weather
+ExecStart=/srv/app/market_weather/scripts/linux/run_alert.sh %i
+TimeoutStartSec=50m
+TimeoutStartFailureMode=kill
+FinalKillSignal=SIGKILL
+TimeoutStopSec=30s
+KillMode=control-group
+MemoryAccounting=yes

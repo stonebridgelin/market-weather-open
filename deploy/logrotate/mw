@@ -1,0 +1,21 @@
+/srv/mw/data/forward/logs/scheduler.log /srv/mw/logs/stocks.log /srv/mw/logs/wx.log /srv/mw/web-work/logs/web.log {
+    su mw mw
+    daily
+    rotate 14
+    compress
+    delaycompress
+    missingok
+    notifempty
+    create 0640 mw mw
+}
+
+/srv/mw/logs/backup.log {
+    su mw mw
+    daily
+    rotate 14
+    compress
+    delaycompress
+    missingok
+    notifempty
+    create 0600 mw mw
+}

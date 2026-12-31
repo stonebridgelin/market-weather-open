@@ -1,0 +1,12 @@
+# market_weather mw-rec（迁移设计 v5 §5.1：美东时刻，夏令时由 systemd 按 America/New_York 自动处理）。
+[Unit]
+Description=Timer for mw-rec.service
+
+[Timer]
+OnCalendar=Mon..Fri 18:05 America/New_York
+Persistent=true
+AccuracySec=1s
+Unit=mw-rec.service
+
+[Install]
+WantedBy=timers.target

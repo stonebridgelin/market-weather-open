@@ -1,0 +1,102 @@
+ticker,name,gics_sector,sector_etf,added_date,status,status_date,approval_ref
+AAPL,Apple Inc.,信息技术,XLK,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+ABBV,AbbVie Inc.,医疗保健,XLV,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+ABT,Abbott Laboratories,医疗保健,XLV,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+ACN,Accenture plc,信息技术,XLK,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+ADBE,Adobe Inc.,信息技术,XLK,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+AMAT,Applied Materials Inc.,信息技术,XLK,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+AMD,Advanced Micro Devices Inc.,信息技术,XLK,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+AMGN,Amgen Inc.,医疗保健,XLV,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+AMT,American Tower Corp.,房地产,null,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+AMZN,Amazon.com Inc.,可选消费,XLY,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+ANET,Arista Networks Inc.,信息技术,XLK,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+AVGO,Broadcom Inc.,信息技术,XLK,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+AXP,American Express Co.,金融,XLF,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+BA,Boeing Co.,工业,XLI,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+BAC,Bank of America Corp.,金融,XLF,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+BKNG,Booking Holdings Inc.,可选消费,XLY,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+BLK,BlackRock Inc.,金融,XLF,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+BMY,Bristol-Myers Squibb Co.,医疗保健,XLV,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+BNY,Bank of New York Mellon Corp.,金融,XLF,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+BRK.B,Berkshire Hathaway Inc. Class B,金融,XLF,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+C,Citigroup Inc.,金融,XLF,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+CAT,Caterpillar Inc.,工业,XLI,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+CMCSA,Comcast Corp.,通信服务,null,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+COF,Capital One Financial Corp.,金融,XLF,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+COP,ConocoPhillips,能源,XLE,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+COST,Costco Wholesale Corp.,必需消费,XLP,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+CRM,Salesforce Inc.,信息技术,XLK,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+CSCO,Cisco Systems Inc.,信息技术,XLK,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+CVS,CVS Health Corp.,医疗保健,XLV,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+CVX,Chevron Corp.,能源,XLE,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+DE,Deere & Co.,工业,XLI,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+DELL,Dell Technologies Inc.,信息技术,XLK,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+DHR,Danaher Corp.,医疗保健,XLV,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+DIS,Walt Disney Co.,通信服务,null,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+DUK,Duke Energy Corp.,公用事业,XLU,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+EMR,Emerson Electric Co.,工业,XLI,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+FDX,FedEx Corp.,工业,XLI,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+GD,General Dynamics Corp.,工业,XLI,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+GE,GE Aerospace,工业,XLI,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+GEV,GE Vernova Inc.,工业,XLI,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+GILD,Gilead Sciences Inc.,医疗保健,XLV,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+GM,General Motors Co.,可选消费,XLY,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+GOOG,Alphabet Inc. Class C,通信服务,null,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+GOOGL,Alphabet Inc. Class A,通信服务,null,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+GS,Goldman Sachs Group Inc.,金融,XLF,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+HD,Home Depot Inc.,可选消费,XLY,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+IBM,International Business Machines Corp.,信息技术,XLK,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+INTC,Intel Corp.,信息技术,XLK,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+INTU,Intuit Inc.,信息技术,XLK,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+ISRG,Intuitive Surgical Inc.,医疗保健,XLV,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+JNJ,Johnson & Johnson,医疗保健,XLV,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+JPM,JPMorgan Chase & Co.,金融,XLF,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+KO,Coca-Cola Co.,必需消费,XLP,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+LIN,Linde plc,原材料,XLB,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+LLY,Eli Lilly and Co.,医疗保健,XLV,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+LMT,Lockheed Martin Corp.,工业,XLI,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+LOW,Lowe's Companies Inc.,可选消费,XLY,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+LRCX,Lam Research Corp.,信息技术,XLK,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+MA,Mastercard Inc.,金融,XLF,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+MCD,McDonald's Corp.,可选消费,XLY,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+MDLZ,Mondelez International Inc.,必需消费,XLP,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+MDT,Medtronic plc,医疗保健,XLV,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+META,Meta Platforms Inc.,通信服务,null,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+MMM,3M Co.,工业,XLI,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+MO,Altria Group Inc.,必需消费,XLP,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+MRK,Merck & Co. Inc.,医疗保健,XLV,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+MS,Morgan Stanley,金融,XLF,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+MSFT,Microsoft Corp.,信息技术,XLK,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+MU,Micron Technology Inc.,信息技术,XLK,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+NEE,NextEra Energy Inc.,公用事业,XLU,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+NFLX,Netflix Inc.,通信服务,null,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+NOW,ServiceNow Inc.,信息技术,XLK,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+NVDA,NVIDIA Corp.,信息技术,XLK,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+ORCL,Oracle Corp.,信息技术,XLK,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+PANW,Palo Alto Networks Inc.,信息技术,XLK,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+PEP,PepsiCo Inc.,必需消费,XLP,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+PFE,Pfizer Inc.,医疗保健,XLV,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+PG,Procter & Gamble Co.,必需消费,XLP,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+PLTR,Palantir Technologies Inc.,信息技术,XLK,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+PM,Philip Morris International Inc.,必需消费,XLP,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+QCOM,Qualcomm Inc.,信息技术,XLK,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+RTX,RTX Corp.,工业,XLI,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+SBUX,Starbucks Corp.,可选消费,XLY,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+SCHW,Charles Schwab Corp.,金融,XLF,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+SNDK,Sandisk Corp.,信息技术,XLK,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+SO,Southern Co.,公用事业,XLU,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+T,AT&T Inc.,通信服务,null,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+TMO,Thermo Fisher Scientific Inc.,医疗保健,XLV,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+TMUS,T-Mobile US Inc.,通信服务,null,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+TSLA,Tesla Inc.,可选消费,XLY,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+TXN,Texas Instruments Inc.,信息技术,XLK,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+UBER,Uber Technologies Inc.,工业,XLI,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+UNH,UnitedHealth Group Inc.,医疗保健,XLV,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+UNP,Union Pacific Corp.,工业,XLI,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+UPS,United Parcel Service Inc.,工业,XLI,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+USB,U.S. Bancorp,金融,XLF,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+V,Visa Inc.,金融,XLF,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+VZ,Verizon Communications Inc.,通信服务,null,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+WFC,Wells Fargo & Co.,金融,XLF,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+WMT,Walmart Inc.,必需消费,XLP,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md
+XOM,Exxon Mobil Corp.,能源,XLE,2026-10-31,active,2026-10-31,docs/design/T05_个股现状面板_设计_v1.4.md

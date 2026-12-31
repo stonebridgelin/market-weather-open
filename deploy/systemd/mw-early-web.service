@@ -1,0 +1,24 @@
+[Unit]
+OnFailure=mw-alert@%n.service
+Description=market_weather early website publication
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=mw
+Group=mw
+UMask=0027
+WorkingDirectory=/srv/app/market_weather
+Environment=TZ=Etc/GMT+7
+Environment=LC_ALL=C.UTF-8
+Environment=LANG=C.UTF-8
+Environment=PYTHONIOENCODING=utf-8
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/srv/app/market_weather/scripts/linux/run_early_web.sh
+TimeoutStartSec=20m
+TimeoutStartFailureMode=kill
+FinalKillSignal=SIGKILL
+TimeoutStopSec=30s
+KillMode=control-group
+MemoryAccounting=yes
